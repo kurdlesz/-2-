@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Trivia — Інтелектуальні вікторини та факти</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav aria-label="Головна навігація">
+            <ul class="nav-list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#trivia">Trivia</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#scores">Scores</a></li>
+                <li><a href="#subscribe">Subscribe</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="section-block">
+            <h1>Ласкаво просимо до World Trivia</h1>
+            <p>
+                <strong>World Trivia</strong> — це міжнародна платформа для поціновувачів інтелектуальних вікторин, 
+                неймовірних наукових фактів та щоденних головоломок. Перевіряйте свої знання у десятках категорій, 
+                змагайтеся з гравцями з усього світу та відкривайте щось нове щодня!
+            </p>
+        </section>
+
+        <section id="trivia" class="section-block">
+            <h2>Цікаві факти дня (Trivia)</h2>
+            
+            <article class="trivia-item">
+                <img src="images/venus.jpg" alt="Ілюстрація планети Венера у космосі">
+                <div class="trivia-content">
+                    <h3>Доба на Венері довша за її рік</h3>
+                    <p>
+                        Венера обертається навколо своєї осі настільки повільно, що один її оберт триває 243 земні доби, 
+                        тоді як повний оберт навколо Сонця займає лише 225 земних діб.
+                    </p>
+                </div>
+            </article>
+
+            <article class="trivia-item">
+                <img src="images/octopus.jpg" alt="Ілюстрація восьминога у глибинах океану">
+                <div class="trivia-content">
+                    <h3>У восьминогів три серця</h3>
+                    <p>
+                        Два зябрових серця перекачують кров крізь зябра для насичення киснем, а третє — системне серце — 
+                        перекачує її по всьому тілу. Цікаво, що під час плавання системне серце зупиняється.
+                    </p>
+                </div>
+            </article>
+
+            <article class="trivia-item">
+                <img src="images/oxford.jpg" alt="Ілюстрація старовинної університетської будівлі">
+                <div class="trivia-content">
+                    <h3>Оксфордський університет старший за імперію Ацтеків</h3>
+                    <p>
+                        Викладання в Оксфорді розпочалося ще близько 1096 року, тоді як заснування Теночтітлана — 
+                        столиці ацтеків — відбулося лише у 1325 році.
+                    </p>
+                </div>
+            </article>
+        </section>
+
+        <section id="categories" class="section-block">
+            <h2>Категорії вікторин</h2>
+            <ul class="categories-list">
+                <li><a href="#science">Наука та технології</a></li>
+                <li><a href="#history">Світова історія</a></li>
+                <li><a href="#geography">Географія та подорожі</a></li>
+                <li><a href="#cinema">Кіно та музика</a></li>
+                <li><a href="#sports">Спорт</a></li>
+                <li><a href="#literature">Література та мистецтво</a></li>
+            </ul>
+        </section>
+
+        <section id="scores" class="section-block">
+            <h2>Таблиця рекордів (Scores)</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Name</th>
+                            <th>Score</th>
+                            <th>Country</th>
+                            <th>Category</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Олена Ковальчук</td>
+                            <td>9850</td>
+                            <td>Ukraine</td>
+                            <td>Наука та технології</td>
+                            <td>2025-05-12</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Liam O'Connor</td>
+                            <td>9620</td>
+                            <td>Ireland</td>
+                            <td>Світова історія</td>
+                            <td>2025-05-11</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Hana Sato</td>
+                            <td>9410</td>
+                            <td>Japan</td>
+                            <td>Географія та подорожі</td>
+                            <td>2025-05-10</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Mateusz Nowak</td>
+                            <td>9180</td>
+                            <td>Poland</td>
+                            <td>Кіно та музика</td>
+                            <td>2025-05-09</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Тарас Шевчук</td>
+                            <td>8990</td>
+                            <td>Ukraine</td>
+                            <td>Спорт</td>
+                            <td>2025-05-08</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="subscribe" class="section-block">
+            <h2>Щоденний виклик</h2>
+            <p>Отримуйте свіжу головоломку щоранку прямо на вашу пошту та тренуйте інтелект!</p>
+            <button type="button" class="pulse-btn" aria-label="Підписатися на щоденну головоломку Puzzle of the Day">
+                Підписатися на «Puzzle of the Day»
+                <span class="sr-only">Натисніть, щоб оформити щоденну розсилку головоломок</span>
+            </button>
+        </section>
+
+        <section id="contact" class="section-block">
+            <h2>Зв'яжіться з нами</h2>
+            <p>Маєте ідею для нового питання або знайшли помилку? Напишіть нашій команді!</p>
+            <form action="#" method="post" class="contact-form">
+                <label for="user-name">Ваше ім’я:</label>
+                <input type="text" id="user-name" name="name" placeholder="Введіть ваше ім'я" required>
+
+                <label for="user-email">Електронна пошта (Email):</label>
+                <input type="email" id="user-email" name="email" placeholder="example@domain.com" required>
+
+                <label for="user-message">Повідомлення:</label>
+                <textarea id="user-message" name="message" rows="5" placeholder="Ваше повідомлення..." required></textarea>
+
+                <button type="submit" class="submit-btn">Надіслати повідомлення</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Компанія «World Trivia». Усі права захищено.</p>
+    </footer>
+</body>
+</html>
