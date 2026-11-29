@@ -1,0 +1,165 @@
+
+$primary-color: #1b263b;
+$secondary-color: #0056b3;
+$text-color: #333333;
+$accent-color: #415a77;
+$link-heading-color: #0066cc;
+$card-bg: #f8f9fa;
+$white: #ffffff;
+$badge-bg: rgba(0, 0, 0, 0.7);
+
+$font-family-base: Arial, sans-serif;
+$font-size-base: 16px;
+$font-size-logo: 1.1rem;
+$font-size-heading: 1.5rem;
+$font-size-card-title: 0.95rem;
+$font-size-date: 0.75rem;
+
+$breakpoints: (
+  mobile: 576px,
+  tablet: 768px,
+  desktop: 1024px,
+);
+
+@mixin respond-to($breakpoint) {
+  @if map-has-key($breakpoints, $breakpoint) {
+    @media (min-width: map-get($breakpoints, $breakpoint)) {
+      @content;
+    }
+  }
+}
+
+// 3. Базові та вкладені стилі
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: $font-family-base;
+  font-size: $font-size-base;
+  color: $text-color;
+  background-color: $white;
+}
+
+#featured_container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 15px;
+  background-color: $primary-color;
+  padding: 15px 30px;
+  color: $white;
+
+  @include respond-to(tablet) {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+    gap: 0;
+  }
+
+  .logo {
+    a {
+      color: $white;
+      font-weight: bold;
+      text-decoration: none;
+      font-size: $font-size-logo;
+    }
+  }
+
+  .nav-menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+
+    a {
+      color: $white;
+      text-decoration: none;
+      transition: color 0.3s ease;
+
+      &:hover {
+        color: $accent-color;
+      }
+    }
+  }
+}
+
+.main-container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 15px;
+
+  h2 {
+    text-align: center;
+    font-size: $font-size-heading;
+    margin-bottom: 30px;
+
+    a {
+      color: $link-heading-color;
+      text-decoration: underline;
+    }
+  }
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+
+  @include respond-to(mobile) {
+    gap: 20px;
+  }
+
+  @include respond-to(tablet) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include respond-to(desktop) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.news-item {
+  background-color: $card-bg;
+  border-radius: 4px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  }
+
+  .news-img-wrapper {
+    position: relative;
+
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .news-date {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      background-color: $badge-bg;
+      color: $white;
+      font-size: $font-size-date;
+      padding: 3px 6px;
+      border-radius: 2px;
+    }
+  }
+
+  h3 {
+    font-size: $font-size-card-title;
+    padding: 15px;
+    color: $secondary-color;
+    line-height: 1.4;
+  }
+}
