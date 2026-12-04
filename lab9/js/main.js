@@ -1,7 +1,4 @@
-// Лабораторна робота №9
-// Ініціалізації змінних. Робота з JavaScript в консолі браузера
 
-// Завдання 1. Hoisting
 console.log("Завдання 1");
 
 console.log(a); // undefined — var піднімається, але не ініціалізується
@@ -21,7 +18,6 @@ try {
 }
 const c = 30;
 
-// Завдання 2. Область видимості змінних
 console.log("Завдання 2");
 
 function testScope() {
@@ -48,7 +44,6 @@ function testScope() {
 
 testScope();
 
-// Завдання 3. Приведення типів
 console.log("Завдання 3");
 
 console.log(5 + "5"); // "55"
@@ -59,7 +54,6 @@ console.log(undefined + 1); // NaN
 console.log(0 == false); // true
 console.log(0 === false); // false
 
-// Завдання 4. Object.freeze()
 console.log("Завдання 4");
 
 const person = {
