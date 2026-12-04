@@ -1,7 +1,6 @@
-
 console.log("Завдання 1");
 
-console.log(a); // undefined — var піднімається, але не ініціалізується
+console.log(a); // undefined
 var a = 10;
 
 try {
@@ -18,6 +17,7 @@ try {
 }
 const c = 30;
 
+
 console.log("Завдання 2");
 
 function testScope() {
@@ -27,22 +27,23 @@ function testScope() {
     const z = 15;
   }
 
-  console.log(x); // 5 — var має функціональну область видимості
+  console.log(x); // 5
 
   try {
-    console.log(y); // ReferenceError: y is not defined — let має блокову область видимості
+    console.log(y); // ReferenceError: y is not defined
   } catch (error) {
     console.log(error.message);
   }
 
   try {
-    console.log(z); // ReferenceError: z is not defined — const має блокову область видимості
+    console.log(z); // ReferenceError: z is not defined
   } catch (error) {
     console.log(error.message);
   }
 }
 
 testScope();
+
 
 console.log("Завдання 3");
 
@@ -53,6 +54,7 @@ console.log(null + 1); // 1
 console.log(undefined + 1); // NaN
 console.log(0 == false); // true
 console.log(0 === false); // false
+
 
 console.log("Завдання 4");
 
@@ -65,19 +67,24 @@ person.age = 31;
 person.city = "New York";
 console.log(person); // { name: "John", age: 31, city: "New York" }
 
-Object.freeze(person);
-
-person.age = 32;
-person.city = "Lviv";
-console.log(person); // { name: "John", age: 31, city: "New York" } — зміни не застосувалися
-
 try {
   person = { name: "Alice", age: 25 }; // TypeError: Assignment to constant variable
 } catch (error) {
   console.log(error.message);
 }
 
-// Завдання 5. checkType()
+Object.freeze(person);
+
+try {
+  person.age = 32;
+  person.country = "USA";
+} catch (error) {
+  console.log(error.message);
+}
+
+console.log(person); // { name: "John", age: 31, city: "New York" }
+
+
 console.log("Завдання 5");
 
 function checkType(value) {
@@ -87,3 +94,4 @@ function checkType(value) {
 console.log(checkType(10)); // "number"
 console.log(checkType("Hello")); // "string"
 console.log(checkType(null)); // "object"
+```[cite: 2, 3, 4, 5]
