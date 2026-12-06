@@ -94,4 +94,3 @@ function checkType(value) {
 console.log(checkType(10)); // "number"
 console.log(checkType("Hello")); // "string"
 console.log(checkType(null)); // "object"
-```[cite: 2, 3, 4, 5]
